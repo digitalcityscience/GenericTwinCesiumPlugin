@@ -2,8 +2,7 @@
 
 #include "GenericTwinCesium.h"
 
-#include "CesiumBuildingLayer.h"
-#include "CesiumTerrainLayer.h"
+#include "Cesium3DTileSetLayer.h"
 
 #include "Layers/LayerRepository.h"
 
@@ -12,8 +11,7 @@
 
 void FGenericTwinCesiumModule::StartupModule()
 {
-	LayerRepository::GetInstance().RegisterLayer(UCesiumBuildingLayer::GetLayerMetaData(), &UCesiumBuildingLayer::Create);
-	LayerRepository::GetInstance().RegisterLayer(UCesiumTerrainLayer::GetLayerMetaData(), &UCesiumTerrainLayer::Create);
+	LayerRepository::GetInstance().RegisterLayer(UCesium3DTileSetLayer::GetLayerMetaData(), &UCesium3DTileSetLayer::Create);
 }
 
 void FGenericTwinCesiumModule::ShutdownModule()
@@ -23,8 +21,7 @@ void FGenericTwinCesiumModule::ShutdownModule()
 
 void FGenericTwinCesiumModule::PostLoadCallback()
 {
-	LayerRepository::GetInstance().RegisterLayer(UCesiumBuildingLayer::GetLayerMetaData(), &UCesiumBuildingLayer::Create);
-	LayerRepository::GetInstance().RegisterLayer(UCesiumTerrainLayer::GetLayerMetaData(), &UCesiumTerrainLayer::Create);
+	LayerRepository::GetInstance().RegisterLayer(UCesium3DTileSetLayer::GetLayerMetaData(), &UCesium3DTileSetLayer::Create);
 }
 
 #undef LOCTEXT_NAMESPACE

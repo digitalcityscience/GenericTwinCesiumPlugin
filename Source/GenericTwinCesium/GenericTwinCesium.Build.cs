@@ -43,6 +43,7 @@ public class GenericTwinCesium : ModuleRules
 
 				"GenericTwinCore",
 				"GeoReferencing",
+				"Json",
 
 				"CesiumRuntime",
 
