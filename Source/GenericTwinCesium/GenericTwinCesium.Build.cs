@@ -58,7 +58,7 @@ public class GenericTwinCesium : ModuleRules
 			}
 			);
 		
-		CppStandard = CppStandardVersion.Cpp17;
+		CppStandard = CppStandardVersion.Cpp20;
 		bEnableExceptions = true;
 
 	}
